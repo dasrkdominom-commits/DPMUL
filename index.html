@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#073b68">
+<title>DPMÚL ROBLOX | Dopravní podnik města Ústí nad Labem</title>
+<style>
+:root{--navy:#073b68;--blue:#0876b9;--cyan:#25a8d7;--ink:#172b3d;--muted:#607487;--bg:#f3f6f9;--line:#dce5ec;--white:#fff;--yellow:#ffcc32}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.topline{background:#052b4d;color:#dcecf8;font-size:12px}.topline .inner,.navwrap,.hero-inner,.container{max-width:1160px;margin:auto;padding-left:22px;padding-right:22px}.topline .inner{display:flex;justify-content:space-between;padding-top:8px;padding-bottom:8px;gap:12px}
+header{background:#fff;box-shadow:0 2px 12px #062d4d12;position:sticky;top:0;z-index:5}.navwrap{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:13px}.emblem{height:51px;width:51px;border-radius:13px;background:linear-gradient(145deg,var(--navy),var(--blue));display:grid;place-items:center;color:#fff;font-size:27px;font-weight:900;box-shadow:0 5px 12px #073b6830}.brand strong{display:block;color:var(--navy);font-size:20px;letter-spacing:-.4px}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.6px;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:22px;font-weight:700;font-size:13px;color:#29445b}nav a:hover{color:var(--blue)}.menu{display:none;border:0;background:var(--pale,#eaf3fa);padding:10px;border-radius:8px;font-size:20px;color:var(--navy)}
+.hero{background:linear-gradient(115deg,#062f55 0%,#075b91 58%,#087eb7 100%);color:white;overflow:hidden;position:relative}.hero-inner{min-height:350px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding-top:42px;padding-bottom:42px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:1.6px;color:#a9def7;text-transform:uppercase}.hero h1{font-size:clamp(34px,5vw,53px);line-height:1.06;letter-spacing:-1.6px;margin:12px 0}.hero p{color:#d8ebf7;max-width:520px;font-size:16px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:7px;padding:12px 17px;font-weight:800;font-size:13px;cursor:pointer;background:var(--yellow);color:#18334a}.btn.light{background:#fff;color:var(--navy)}.btn.blue{background:var(--blue);color:#fff}.hero-art{min-height:230px;display:flex;align-items:center;justify-content:center;position:relative}.bus{width:min(100%,440px);height:185px;border-radius:28px 28px 17px 17px;background:#f8fbff;position:relative;box-shadow:0 22px 35px #001a2d55;transform:rotate(-3deg);border:5px solid #d5e5ee}.bus:before{content:"";position:absolute;left:15px;right:15px;top:15px;height:68px;background:linear-gradient(90deg,#183d57,#315c75);border-radius:12px 12px 4px 4px;border:4px solid #d9e9f2}.bus:after{content:"DPMÚL ROBLOX";position:absolute;left:25px;top:105px;color:var(--navy);font-weight:900;font-size:22px;letter-spacing:-.7px}.bus-stripe{position:absolute;left:0;right:0;top:91px;height:9px;background:var(--yellow)}.wheel{position:absolute;bottom:-17px;width:48px;height:48px;background:#182a38;border:7px solid #78909f;border-radius:50%}.wheel.one{left:58px}.wheel.two{right:58px}.hero-note{position:absolute;right:3px;bottom:2px;color:#c2e8fa;font-size:11px}
+.container{padding-top:27px;padding-bottom:45px}.section-title{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:0 0 15px}.section-title h2{margin:0;color:var(--navy);font-size:23px;letter-spacing:-.5px}.section-title p{margin:3px 0 0;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:19px;box-shadow:0 4px 15px #153d5c08}.card h3{margin:0 0 13px;color:var(--navy);font-size:17px}.board-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.live{font-size:11px;font-weight:800;color:#168052;background:#e8f7ef;padding:5px 8px;border-radius:20px}.departures{width:100%;border-collapse:collapse}.departures th{text-align:left;color:#738598;text-transform:uppercase;letter-spacing:.5px;font-size:10px;padding:9px 7px;border-bottom:1px solid var(--line)}.departures td{padding:12px 7px;border-bottom:1px solid #edf1f4;font-size:13px}.departures tr:last-child td{border-bottom:0}.line{display:inline-block;background:var(--navy);color:#fff;min-width:34px;text-align:center;padding:4px 7px;border-radius:5px;font-weight:900}.time{font-weight:900;color:var(--navy);font-variant-numeric:tabular-nums}.destination{font-weight:700}.platform{color:var(--muted)}.status{font-size:11px;font-weight:800;color:#168052}.status.delay{color:#b16a00}.quicklinks{display:grid;grid-template-columns:1fr 1fr;gap:10px}.quick{border:1px solid var(--line);border-radius:9px;padding:13px;background:#fbfdff;transition:.15s}.quick:hover{border-color:#8bbbd8;background:#f0f8fd}.quick b{display:block;color:var(--navy);font-size:13px}.quick span{font-size:11px;color:var(--muted)}.quick i{font-style:normal;font-size:20px;display:block;margin-bottom:6px}
+.notice{display:flex;gap:13px;align-items:flex-start;border-left:4px solid var(--yellow);background:#fff9e8;padding:14px;border-radius:7px;margin-top:17px}.notice b{display:block;color:#624900;font-size:13px}.notice p{margin:3px 0 0;color:#78652a;font-size:12px}.notice .sign{font-size:22px}
+.section{margin-top:30px}.line-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.line-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:15px}.line-card strong{display:inline-grid;place-items:center;background:var(--blue);color:white;width:38px;height:38px;border-radius:9px;font-size:17px}.line-card h3{font-size:14px;margin:10px 0 3px;color:var(--navy)}.line-card p{margin:0;color:var(--muted);font-size:12px}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.info-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:17px}.info-card .ico{font-size:25px}.info-card h3{font-size:15px;color:var(--navy);margin:7px 0 4px}.info-card p{font-size:12px;color:var(--muted);margin:0}
+footer{background:#062b4d;color:#d8e6f0}.foot{max-width:1160px;margin:auto;padding:28px 22px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:25px}.foot h3{color:#fff;font-size:14px;margin:0 0 9px}.foot p,.foot a{font-size:12px;color:#b9cddd;margin:4px 0;display:block}.copyright{border-top:1px solid #ffffff20;text-align:center;padding:12px;color:#9eb8ca;font-size:11px}
+@media(max-width:850px){nav{display:none;position:absolute;top:82px;left:0;right:0;background:white;padding:18px 22px;box-shadow:0 10px 15px #0001;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.hero-inner{grid-template-columns:1fr}.hero-art{min-height:190px}.grid{grid-template-columns:1fr}.line-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.topline .inner span:last-child{display:none}.brand strong{font-size:16px}.brand small{font-size:9px}.hero-inner{padding-top:34px;padding-bottom:28px}.hero-art{min-height:150px}.bus{height:145px;transform:scale(.85) rotate(-3deg)}.bus:before{height:48px}.bus:after{top:83px;font-size:18px}.bus-stripe{top:68px}.line-grid{grid-template-columns:1fr 1fr}.info-grid{grid-template-columns:1fr}.foot{grid-template-columns:1fr}.quicklinks{grid-template-columns:1fr 1fr}.card{padding:14px}}
+</style>
+</head>
+<body>
+<div class="topline"><div class="inner"><span>Oficiální informační web dopravce ve světě Roblox</span><span>Ústecký kraj · Roblox</span></div></div>
+<header><div class="navwrap">
+ <a class="brand" href="#domu"><div class="emblem">D</div><div><strong>DPMÚL ROBLOX</strong><small>Dopravní podnik města Ústí nad Labem</small></div></a>
+ <button class="menu" id="menu" aria-label="Otevřít navigaci">☰</button>
+ <nav id="nav"><a href="#domu">Úvod</a><a href="#odjezdy">Odjezdy</a><a href="#linky">Linky</a><a href="#jizdne">Jízdné</a><a href="#informace">Informace</a></nav>
+</div></header>
+<section class="hero" id="domu"><div class="hero-inner">
+ <div><div class="eyebrow">Doprava v Ústeckém kraji • Roblox</div><h1>Jedeme s vámi.<br>Každý den.</h1><p>Vítejte na stránkách DPMÚL ROBLOX. Prohlédněte si autobusové a trolejbusové linky v Ústí nad Labem a okolí v našem Roblox světě.</p><div class="hero-actions"><a class="btn" href="#odjezdy">Zobrazit odjezdy →</a><a class="btn light" href="#linky">Naše linky</a></div></div>
+ <div class="hero-art" aria-label="Ilustrační městský autobus DPMÚL ROBLOX"><div class="bus"><div class="bus-stripe"></div><div class="wheel one"></div><div class="wheel two"></div></div><div class="hero-note">Ilustrační autobus • DPMÚL ROBLOX</div></div>
+</div></section>
+<main class="container">
+ <div class="grid">
+  <section class="card" id="odjezdy"><div class="board-head"><h3>🕒 Nejbližší odjezdy</h3><span class="live">● UKÁZKOVÁ DATA</span></div>
+   <table class="departures"><thead><tr><th>Linka</th><th>Směr</th><th>Odjezd</th><th>Nástupiště</th><th>Stav</th></tr></thead><tbody>
+    <tr><td><span class="line">1</span></td><td class="destination">Klíše</td><td class="time">09:35</td><td class="platform">A</td><td class="status">Včas</td></tr>
+    <tr><td><span class="line">2</span></td><td class="destination">Krásné Březno</td><td class="time">09:42</td><td class="platform">B</td><td class="status">Včas</td></tr>
+    <tr><td><span class="line">5</span></td><td class="destination">Střekov</td><td class="time">09:48</td><td class="platform">C</td><td class="status delay">+ 3 min</td></tr>
+    <tr><td><span class="line">10</span></td><td class="destination">Všebořice</td><td class="time">09:55</td><td class="platform">A</td><td class="status">Včas</td></tr>
+   </tbody></table><p style="font-size:11px;color:#718397;margin:10px 0 0">Odjezdy jsou pouze demonstrační a nejsou napojeny na skutečný provoz.</p>
+  </section>
+  <aside class="card"><h3>Rychlé odkazy</h3><div class="quicklinks">
+   <a class="quick" href="#linky"><i>🚌</i><b>Seznam linek</b><span>Trasy a čísla linek</span></a>
+   <a class="quick" href="#jizdne"><i>🎫</i><b>Jízdné</b><span>Tarif a jízdenky</span></a>
+   <a class="quick" href="#informace"><i>📢</i><b>Aktuality</b><span>Provozní informace</span></a>
+   <a class="quick" href="#kontakt"><i>✉️</i><b>Kontakt</b><span>Napište nám</span></a>
+  </div>
+  <div class="notice"><div class="sign">ℹ️</div><div><b>Vítejte u DPMÚL ROBLOX</b><p>Tento web je fanouškovský projekt pro Roblox zasazený do Ústí nad Labem v Ústeckém kraji. Nejde o skutečný dopravní podnik ani oficiální stránky DPMÚL.</p></div></div>
+  </aside>
+ </div>
+ <section class="section" id="linky"><div class="section-title"><div><h2>Naše linky</h2><p>Vyberte si linku městské dopravy.</p></div><span class="muted">Ukázková síť Roblox</span></div>
+  <div class="line-grid">
+   <article class="line-card"><strong>1</strong><h3>Ústí n. L. – Klíše</h3><p>Městská autobusová linka</p></article>
+   <article class="line-card"><strong>2</strong><h3>Ústí n. L. – Krásné Březno</h3><p>Městská autobusová linka</p></article>
+   <article class="line-card"><strong>5</strong><h3>Ústí n. L. – Střekov</h3><p>Městská autobusová linka</p></article>
+   <article class="line-card"><strong>10</strong><h3>Ústí n. L. – Všebořice</h3><p>Městská autobusová linka</p></article>
+  </div>
+ </section>
+ <section class="section" id="jizdne"><div class="section-title"><div><h2>Jízdné a přepravní informace</h2><p>Informace pro cestující v Roblox světě.</p></div></div>
+  <div class="info-grid">
+   <article class="info-card"><div class="ico">🎫</div><h3>Jízdenky</h3><p>Informace o cenách a typech jízdenek doplň podle pravidel svého Roblox dopravního podniku.</p></article>
+   <article class="info-card"><div class="ico">📱</div><h3>Jak cestovat</h3><p>Před jízdou si ověř číslo linky, směr a zastávku nástupu.</p></article>
+   <article class="info-card"><div class="ico">♿</div><h3>Přeprava cestujících</h3><p>Dodržuj pravidla serveru a pokyny řidičů a dispečerů.</p></article>
+  </div>
+ </section>
+ <section class="section" id="informace"><div class="section-title"><div><h2>Aktuality a oznámení</h2><p>Důležité zprávy z provozu DPMÚL ROBLOX.</p></div></div>
+  <div class="card"><div class="notice" style="margin:0"><div class="sign">📢</div><div><b>DPMÚL ROBLOX – Ústí nad Labem, Ústecký kraj</b><p>Vítejte na novém informačním webu. Další oznámení, výluky a změny linek zde může doplnit správce dopravního podniku.</p></div></div></div>
+ </section>
+ <section class="section" id="kontakt"><div class="section-title"><div><h2>Kontakt</h2><p>Spojení s vedením dopravního podniku.</p></div></div>
+  <div class="info-grid">
+   <article class="info-card"><div class="ico">🏢</div><h3>DPMÚL ROBLOX</h3><p>Dopravní podnik města Ústí nad Labem – Roblox projekt.</p></article>
+   <article class="info-card"><div class="ico">💬</div><h3>Komunita</h3><p>Doplň odkaz na Roblox skupinu nebo komunitní server.</p></article>
+   <article class="info-card"><div class="ico">🛠️</div><h3>Správa webu</h3><p>Provozní údaje a kontakty spravuje majitel Roblox projektu.</p></article>
+  </div>
+ </section>
+</main>
+<footer><div class="foot"><div><h3>DPMÚL ROBLOX</h3><p>Dopravní podnik města Ústí nad Labem</p><p>Fanouškovský dopravní projekt ve hře Roblox.</p></div><div><h3>Rychlá navigace</h3><a href="#odjezdy">Odjezdy</a><a href="#linky">Linky</a><a href="#jizdne">Jízdné</a></div><div><h3>Důležité upozornění</h3><p>Neoficiální web vytvořený pro Roblox. Nezastupuje skutečný DPMÚL.</p></div></div><div class="copyright">© 2026 DPMÚL ROBLOX · Ústí nad Labem, Ústecký kraj · Neoficiální fanouškovský projekt</div></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>{nav.classList.toggle('open');menu.setAttribute('aria-expanded',nav.classList.contains('open')?'true':'false');});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+</body></html>
